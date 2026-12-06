@@ -8,12 +8,12 @@ return [
         'host'     => 'mail.bemarketingcr.com',
         'port'     => 465,
         'secure'   => 'ssl',
-        'username' => 'formulario@bemarketingcr.com',
-        'password' => 'CAMBIAR_POR_LA_CONTRASEÑA', // ← poner la contraseña directamente en el servidor
+        'username' => 'info@bemarketingcr.com',
+        'password' => '?W@u6D_s1]dE?wfP', // NO subir a git
     ],
 
     // Remitente: debe ser la misma cuenta autenticada para que SPF/DKIM alineen
-    'from_email' => 'formulario@bemarketingcr.com',
+    'from_email' => 'info@bemarketingcr.com',
     'from_name'  => 'BeMarketing — Formulario web',
 
     // Destino principal: recibe todos los mensajes

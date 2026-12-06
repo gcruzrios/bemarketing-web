@@ -3,6 +3,7 @@
  * Endpoint del formulario de contacto de BeMarketing.
  * Recibe POST (form-data), valida los campos y envía el correo por
  * SMTP autenticado (mail.bemarketingcr.com) usando PHPMailer.
+ * Además registra la solicitud como lead en el CRM (crm-lead.php).
  *
  * Destinatarios:
  *   - Siempre: info@bemarketingcr.com (to_email en mail-config.php)
@@ -19,6 +20,7 @@ use PHPMailer\PHPMailer\Exception as MailerException;
 require_once __DIR__ . '/vendor/PHPMailer/src/Exception.php';
 require_once __DIR__ . '/vendor/PHPMailer/src/PHPMailer.php';
 require_once __DIR__ . '/vendor/PHPMailer/src/SMTP.php';
+require_once __DIR__ . '/crm-lead.php';
 
 $config = require __DIR__ . '/mail-config.php';
 
@@ -163,6 +165,15 @@ $textBody = "Nueva solicitud — {$originLabel}\n\n"
     . "Nombre: {$name}\nNegocio: {$business}\nCorreo: {$email}\nWhatsApp: {$phone}\nSector: {$sector}\n"
     . "Tamaño: " . ($size !== '' ? $size : '—') . "\nPrioridades: " . ($needs !== '' ? $needs : '—') . "\n\n"
     . "Mensaje\n" . ($message !== '' ? $message : '—') . "\n\nRecibido el {$sentAt}";
+
+// --- Lead en el CRM ------------------------------------------------------
+// Va antes del correo para no perder el contacto si el SMTP falla.
+$crmResult = sendLeadToCrm([
+    'name' => $name, 'business' => $business, 'email' => $email, 'phone' => $phone,
+    'sector' => $sector, 'interest' => $interest, 'size' => $size, 'needs' => $needs,
+    'message' => $message, 'form_origin' => $formOrigin,
+]);
+logMailAttempt($crmResult, 'crm', $email);
 
 // --- Envío por SMTP ------------------------------------------------------
 $smtp = $config['smtp'];

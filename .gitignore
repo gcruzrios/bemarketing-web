@@ -8,3 +8,7 @@ Thumbs.db
 
 # Log del formulario de contacto (se genera en el servidor)
 mail/mail-log.php
+Nuevo-Sitio/mail/mail-log.php
+
+# API key del CRM
+Nuevo-Sitio/mail/crm-config.php

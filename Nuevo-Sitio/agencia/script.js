@@ -100,8 +100,46 @@ document.addEventListener('DOMContentLoaded', () => {
     wa.target = '_blank';
     wa.rel = 'noopener';
     wa.setAttribute('aria-label', L.waLabel);
-    wa.innerHTML = `<img src="../images/natalia-avatar-v2.jpg" alt="${L.waAlt}" width="64" height="64">`;
+    wa.innerHTML = `<img src="../images/natalia-avatar-v2.jpg" alt="" width="64" height="64"><span class="wa-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.29-.15-1.71-.85-1.98-.94-.27-.1-.46-.15-.66.15-.2.29-.76.94-.93 1.13-.17.2-.34.22-.63.07-.29-.15-1.22-.45-2.32-1.43-.86-.76-1.44-1.71-1.61-2-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.2-.29.29-.49.1-.2.05-.37-.02-.51-.07-.15-.66-1.59-.9-2.18-.24-.57-.48-.5-.66-.5-.17-.01-.37-.01-.56-.01-.2 0-.51.07-.78.37-.27.29-1.02 1-1.02 2.44 0 1.44 1.05 2.83 1.19 3.02.15.2 2.06 3.14 4.99 4.41.7.3 1.24.48 1.67.61.7.22 1.34.19 1.84.12.56-.08 1.71-.7 1.96-1.37.24-.68.24-1.26.17-1.37-.07-.12-.26-.19-.55-.34z"/><path d="M12.02 2C6.5 2 2 6.48 2 12c0 1.85.5 3.63 1.44 5.19L2 22l4.94-1.4A9.96 9.96 0 0 0 12.02 22C17.5 22 22 17.52 22 12S17.5 2 12.02 2zm0 18.11c-1.64 0-3.24-.44-4.63-1.28l-.33-.2-3.13.89.85-3.08-.22-.32A8.09 8.09 0 0 1 3.9 12c0-4.48 3.65-8.11 8.12-8.11 4.47 0 8.11 3.63 8.11 8.11 0 4.48-3.64 8.11-8.11 8.11z"/></svg></span>`;
     document.body.appendChild(wa);
+  }
+
+  // ---------- Asistente Natalia (WhatsApp) ----------
+  const wa = document.querySelector('.wa-float');
+  // En pantallas angostas solo queda el botón, para no tapar el contenido
+  let dismissed = false;
+  try { dismissed = sessionStorage.getItem('waClosed') === '1'; } catch (e) {}
+  if (wa && !dismissed && window.matchMedia('(min-width: 641px)').matches) {
+    const T = EN ? {
+      role: 'AI assistant · BeMarketing', close: 'Close', ask: 'Ask anything…', send: 'Send on WhatsApp',
+      hello: 'Hi! I’m Natalia, BeMarketing’s AI assistant. How can I help you today?',
+    } : {
+      role: 'Asistente de IA · BeMarketing', close: 'Cerrar', ask: 'Escriba su consulta…', send: 'Enviar por WhatsApp',
+      hello: '¡Hola! Soy Natalia, asistente de IA de BeMarketing. ¿Cómo puedo ayudarle hoy?',
+    };
+    const card = document.createElement('aside');
+    card.className = 'wa-card';
+    card.setAttribute('aria-label', 'Natalia');
+    card.innerHTML = `<div class="wa-card-head"><img src="${wa.querySelector('img').getAttribute('src')}" alt="" width="36" height="36"><div><strong>Natalia</strong><small>${T.role}</small></div><button type="button" class="wa-close" aria-label="${T.close}">×</button></div><p>${T.hello}</p>`;
+    const ask = document.createElement('form');
+    ask.className = 'wa-ask';
+    ask.innerHTML = `<input type="text" aria-label="${T.ask}" placeholder="${T.ask}" autocomplete="off"><button type="submit" aria-label="${T.send}">➤</button>`;
+    card.hidden = ask.hidden = true;
+    document.body.append(card, ask);
+    setTimeout(() => { card.hidden = ask.hidden = false; }, 2500);
+
+    card.querySelector('.wa-close').addEventListener('click', () => {
+      card.remove(); ask.remove();
+      try { sessionStorage.setItem('waClosed', '1'); } catch (e) {}
+    });
+    ask.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const text = ask.querySelector('input').value.trim();
+      const url = new URL(wa.href);
+      if (text) url.search = '?text=' + encodeURIComponent(text);
+      window.open(url.href, '_blank', 'noopener');
+      ask.reset();
+    });
   }
 
   // Reveal on scroll

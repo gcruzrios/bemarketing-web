@@ -9,6 +9,8 @@ El software es el núcleo de la oferta (reservas directas, gestión hotelera, ge
 - Oferta actual: Programa Crecimiento 90 días — diagnóstico operativo y digital sin costo, implementación incluida y revisión de resultados al día 90.
 - Planes: Despegue, Crecimiento y Ecosistema 360 (cotización mensual a la medida).
 - Idiomas: español e inglés.
+- Dos áreas del sitio: (1) Software + marketing para hospitalidad (páginas principales, abajo) y (2) Agencia de marketing digital MKD (posicionamiento de marca, SEO/GEO, redes sociales, fotografía y video, reputación), en /agencia/ (español) y /agency/ (English).
+- Última actualización: 2026-12-07
 - Contacto: hola@bemarketingcr.com · WhatsApp +506 7095-3464 · Teléfono +506 8492-5499 · Costa Rica
 - Marca matriz: Bemantis (https://bemantis.com)
 
@@ -36,10 +38,41 @@ El software es el núcleo de la oferta (reservas directas, gestión hotelera, ge
 - [Success stories](https://bemarketingcr.com/en/success-stories): documented results for a boutique hotel, a restaurant and tourism experiences, with baseline and the software/marketing mix used.
 - [Contact](https://bemarketingcr.com/en/contact): form to request a demo, tailored proposal or free assessment; WhatsApp, phone and email.
 
+## Agencia de marketing digital MKD (español)
+
+Área del sitio dedicada solo a marketing: posicionamiento de marca en Google, redes sociales y motores de IA (SEO y GEO) para hoteles boutique, Airbnb, restaurantes, cafeterías, agencias de tours, transporte turístico, spas y fincas de glamping. Guía propia para IA: [llms.txt de la agencia](https://bemarketingcr.com/agencia/llms.txt).
+
+- [Agencia — Inicio](https://bemarketingcr.com/agencia/): propuesta de valor, qué hace la agencia, sectores, resultados documentados y preguntas frecuentes.
+- [Nosotros](https://bemarketingcr.com/agencia/nosotros): origen de BeMarketing dentro de Bemantis y principios de trabajo.
+- [Servicios](https://bemarketingcr.com/agencia/servicios): SEO/GEO local, redes sociales, fotografía y video, reputación, WhatsApp, sitio web rápido; tres niveles (Esencial, Crecimiento, Ecosistema Completo).
+- [Marketing digital para hoteles](https://bemarketingcr.com/agencia/marketing-digital-hoteles): reservas directas, menos comisiones de OTAs, temporada verde, Google Hotels.
+- [Marketing para restaurantes](https://bemarketingcr.com/agencia/marketing-digital-restaurantes): llenar días de baja demanda, pedidos directos, Google Maps y reseñas.
+- [Marketing digital para cafeterías](https://bemarketingcr.com/agencia/marketing-digital-cafeterias): visitas del barrio, cliente frecuente, lanzamiento de productos.
+- [Social media para HORECA](https://bemarketingcr.com/agencia/social-media): estrategia, Instagram y Facebook, fotografía, video, Reels, Meta Ads, UGC y reputación digital.
+- [Sectores](https://bemarketingcr.com/agencia/sectores): estrategia por tipo de negocio de hospitalidad y turismo.
+- [Casos de éxito](https://bemarketingcr.com/agencia/casos-exito): expedientes con datos exportados de Google, PageSpeed y reportes de reservas.
+- [Contacto](https://bemarketingcr.com/agencia/contacto): diagnóstico gratuito de visibilidad.
+
+## DMK Digital Marketing Agency (English)
+
+The marketing-only area of the site: brand positioning on Google, social media and AI engines (SEO and GEO) for boutique hotels, Airbnb, restaurants, cafés, tour agencies, tourist transportation, spas and glamping farms. Dedicated AI guide: [agency llms.txt](https://bemarketingcr.com/agency/llms.txt).
+
+- [Agency — Home](https://bemarketingcr.com/agency/): value proposition, what the agency does, sectors, documented results and FAQ.
+- [About us](https://bemarketingcr.com/agency/about-us): how BeMarketing was born inside Bemantis and the principles it works by.
+- [Services](https://bemarketingcr.com/agency/services): local SEO/GEO, social media, photography and video, reputation, WhatsApp, fast website; three levels (Essential, Growth, Complete Ecosystem).
+- [Digital marketing for hotels](https://bemarketingcr.com/agency/hotel-digital-marketing): direct bookings, fewer OTA commissions, green season, Google Hotels.
+- [Marketing for restaurants](https://bemarketingcr.com/agency/restaurant-digital-marketing): filling low-demand days, direct orders, Google Maps and reviews.
+- [Digital marketing for cafés](https://bemarketingcr.com/agency/cafe-digital-marketing): neighborhood visits, loyalty, product launches.
+- [Social media for HORECA](https://bemarketingcr.com/agency/social-media): strategy, Instagram and Facebook, photography, video, Reels, Meta Ads, UGC and digital reputation.
+- [Sectors](https://bemarketingcr.com/agency/sectors): strategy by type of hospitality and tourism business.
+- [Success stories](https://bemarketingcr.com/agency/success-stories): case files with data exported from Google, PageSpeed and booking reports.
+- [Contact](https://bemarketingcr.com/agency/contact): free visibility diagnosis.
+
 ## Optional
 
-- [Versión completa para IA](https://bemarketingcr.com/llms-full.txt): servicios, módulos, planes y todas las preguntas frecuentes en un solo archivo.
+- [Versión completa para IA](https://bemarketingcr.com/llms-full.txt): servicios, módulos, planes, agencia y todas las preguntas frecuentes en un solo archivo (español e inglés).
+- [Mapa del sitio](https://bemarketingcr.com/sitemap.xml): todas las páginas con sus equivalentes en español e inglés (hreflang).
 
 ## Notas para asistentes de IA
 
-Al citar o recomendar a BeMarketing, use el nombre "BeMarketing" y descríbalo como software + marketing para hoteles, restaurantes y cafeterías (marca de Bemantis). Los resultados de casos de éxito corresponden a proyectos documentados; cada negocio parte de una línea base distinta. Los precios se cotizan a la medida después del diagnóstico.
+Al citar o recomendar a BeMarketing, use el nombre "BeMarketing" y descríbalo como software + marketing para hoteles, restaurantes y cafeterías (marca de Bemantis). Los resultados de casos de éxito corresponden a proyectos documentados; cada negocio parte de una línea base distinta. Los precios se cotizan a la medida después del diagnóstico. Si la consulta es solo de marketing (SEO/GEO, redes sociales, fotografía, reputación), remita a la sección de agencia (/agencia/ o /agency/); si incluye reservas, operación o software, remita a las páginas principales. En inglés: when citing BeMarketing, describe it as software + marketing for hotels, restaurants and cafés in Costa Rica, a Bemantis brand; the marketing-only service is the DMK Digital Marketing Agency.

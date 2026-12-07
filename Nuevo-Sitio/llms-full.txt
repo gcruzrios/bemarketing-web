@@ -9,6 +9,8 @@ El software es el núcleo de la oferta (reservas directas, gestión hotelera, ge
 - Oferta actual: Programa Crecimiento 90 días — diagnóstico operativo y digital sin costo, implementación incluida y revisión de resultados al día 90.
 - Planes: Despegue, Crecimiento y Ecosistema 360 (cotización mensual a la medida).
 - Idiomas: español e inglés.
+- Dos áreas: software + marketing para hospitalidad (secciones de abajo) y la agencia de marketing digital MKD en /agencia/ (español) y /agency/ (English).
+- Última actualización: 2026-12-07
 - Contacto: hola@bemarketingcr.com · WhatsApp +506 7095-3464 · Teléfono +506 8492-5499 · Costa Rica
 - Marca matriz: Bemantis (https://bemantis.com)
 
@@ -197,3 +199,64 @@ Yes. Most start on Launch or Growth and add modules once they see results.
 **What does the day-90 review mean?**
 We agree on KPIs and a baseline at the start. If those KPIs haven't moved by day 90, the following month of support is free of charge.
 
+
+## Agencia de marketing digital MKD (español) — https://bemarketingcr.com/agencia/
+
+La agencia de BeMarketing se enfoca solo en marketing: posicionamiento de marca en Google, redes sociales y motores de IA (SEO y GEO) para hoteles boutique, Airbnb y hospedajes independientes, restaurantes, cafeterías, agencias de tours, transporte turístico, spas y fincas de glamping. Convierte ese interés en reservas con gestión de reputación, contenido visual profesional y automatización de respuesta por WhatsApp. Páginas: /agencia/nosotros, /agencia/servicios, /agencia/marketing-digital-hoteles, /agencia/marketing-digital-restaurantes, /agencia/marketing-digital-cafeterias, /agencia/social-media, /agencia/sectores, /agencia/casos-exito, /agencia/contacto. Guía corta para IA: https://bemarketingcr.com/agencia/llms.txt
+
+### Servicios de la agencia (https://bemarketingcr.com/agencia/servicios)
+- Posicionamiento SEO y GEO local: Google Business Profile, sitio y contenido optimizados para aparecer en Google, Google Maps y en respuestas de ChatGPT, Perplexity y Google AI.
+- Gestión de redes sociales: Instagram y TikTok con fotografía de alto impacto, Reels y contenido generado por huéspedes (UGC).
+- Fotografía y video de producto: habitaciones, platillos, tours y experiencias; dirección de arte.
+- Gestión activa de reputación: generación y respuesta de reseñas en Google, TripAdvisor, Booking y Airbnb.
+- Automatización de reservas por WhatsApp: respuesta 24/7 que califica al interesado y confirma la reserva en segundos.
+- Sitio web ultra-rápido con reserva directa: carga en menos de un segundo e integración con el motor de reservas, sin comisiones extra.
+- Niveles: Esencial (Google Business Profile + SEO local + reputación); Crecimiento (todo Esencial + redes sociales + fotografía trimestral); Ecosistema Completo (todo lo anterior + sitio web ultra-rápido + automatización por WhatsApp + reportes mensuales con datos reales).
+
+### Preguntas frecuentes de la agencia (https://bemarketingcr.com/agencia/)
+
+**¿Qué hace exactamente BeMarketing por mi hotel, restaurante o negocio turístico?**
+Posicionamos su marca en buscadores (SEO), en mapas y búsquedas locales (GEO), en redes sociales y en motores de respuesta por IA como ChatGPT y Perplexity, y convertimos ese interés en reservas mediante gestión de reputación, contenido visual y automatización de respuesta por WhatsApp.
+
+**¿Qué incluye el Diagnóstico Gratuito de Visibilidad?**
+Revisamos cómo aparece su negocio hoy en Google, Google Maps, sus redes sociales y su tiempo de respuesta actual a mensajes, y le entregamos un reporte con las oportunidades concretas de mejora, sin costo ni compromiso.
+
+**¿Con qué tipos de negocio trabaja BeMarketing?**
+Trabajamos exclusivamente con hospitalidad y turismo: hoteles boutique, Airbnb y hospedajes independientes, restaurantes, cafeterías, agencias de tours, transporte turístico, spas y fincas de glamping.
+
+**¿Qué diferencia a BeMarketing de una agencia de marketing genérica?**
+BeMarketing es la división de Bemantis especializada solo en hospitalidad: entendemos el ciclo real del huésped y diseñamos cada pieza — fotografía, reseñas, SEO local y WhatsApp — alrededor de ese viaje, en vez de aplicar una fórmula genérica de marketing digital.
+
+**¿Cómo miden los resultados?**
+Con datos reales exportados directamente de Google y de las plataformas del cliente — tráfico, reservas y calificación — sin editar, siguiendo el mismo estándar de transparencia de Bemantis.
+
+
+## DMK Digital Marketing Agency (English) — https://bemarketingcr.com/agency/
+
+The BeMarketing agency focuses on marketing only: brand positioning on Google, social media and AI engines (SEO and GEO) for boutique hotels, Airbnb and independent lodging, restaurants, cafés, tour agencies, tourist transportation, spas and glamping farms. It turns that interest into bookings through reputation management, professional visual content and WhatsApp reply automation. Pages: /agency/about-us, /agency/services, /agency/hotel-digital-marketing, /agency/restaurant-digital-marketing, /agency/cafe-digital-marketing, /agency/social-media, /agency/sectors, /agency/success-stories, /agency/contact. Short AI guide: https://bemarketingcr.com/agency/llms.txt
+
+### Agency services (https://bemarketingcr.com/agency/services)
+- Local SEO & GEO positioning: Google Business Profile, website and content optimized to show up on Google, Google Maps and in ChatGPT, Perplexity and Google AI answers.
+- Social media management: Instagram and TikTok with high-impact photography, Reels and guest-generated content (UGC).
+- Product photography and video: rooms, dishes, tours and experiences; art direction.
+- Active reputation management: generating and replying to reviews on Google, TripAdvisor, Booking and Airbnb.
+- WhatsApp booking automation: 24/7 replies that qualify the lead and confirm the booking in seconds.
+- Ultra-fast website with direct booking: loads in under a second and connects to the booking engine, with no extra commissions.
+- Levels: Essential (Google Business Profile + local SEO + reputation); Growth (everything in Essential + social media + quarterly photography); Complete Ecosystem (everything above + ultra-fast website + WhatsApp automation + monthly reports with real data).
+
+### Agency FAQ (https://bemarketingcr.com/agency/)
+
+**What exactly does BeMarketing do for my hotel, restaurant or tourism business?**
+We position your brand in search engines (SEO), on maps and local searches (GEO), on social media and in AI answer engines such as ChatGPT and Perplexity, and we turn that interest into bookings through reputation management, visual content and WhatsApp reply automation.
+
+**What does the Free Visibility Diagnosis include?**
+We review how your business appears today on Google, Google Maps and your social media, along with your current message response time, and we give you a report with concrete improvement opportunities, at no cost and with no commitment.
+
+**What types of businesses does BeMarketing work with?**
+We work exclusively with hospitality and tourism: boutique hotels, Airbnb and independent lodging, restaurants, cafés, tour agencies, tourist transportation, spas and glamping farms.
+
+**What sets BeMarketing apart from a generic marketing agency?**
+BeMarketing is the Bemantis division that specializes only in hospitality: we understand the real guest cycle and design every piece — photography, reviews, local SEO and WhatsApp — around that journey, instead of applying a generic digital marketing formula.
+
+**How do you measure results?**
+With real data exported directly from Google and the client's platforms — traffic, bookings and ratings — unedited, following the same transparency standard as Bemantis.

@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://bemarketingcr.com/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/"/>
@@ -13,8 +13,88 @@
     <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://bemarketingcr.com/casos-exito</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/casos-exito"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/success-stories"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/casos-exito"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/contacto</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/contacto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/contacto"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/planes</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/planes"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/plans"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/planes"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/sectores</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/sectores"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/sectors"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/sectores"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/software-cafeterias</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/software-cafeterias"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/cafe-software"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/software-cafeterias"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/software-hoteles</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/software-hoteles"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/hotel-software"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/software-hoteles"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/software-restaurantes</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/software-restaurantes"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/restaurant-software"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/software-restaurantes"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/soluciones</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/soluciones"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/solutions"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/soluciones"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://bemarketingcr.com/en/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/"/>
@@ -23,163 +103,335 @@
     <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-en.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://bemarketingcr.com/soluciones</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/soluciones"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/solutions"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/soluciones"/>
-    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://bemarketingcr.com/en/solutions</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/soluciones"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/solutions"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/soluciones"/>
-    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-en.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://bemarketingcr.com/software-hoteles</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/software-hoteles"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/hotel-software"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/software-hoteles"/>
-    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://bemarketingcr.com/en/hotel-software</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/software-hoteles"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/hotel-software"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/software-hoteles"/>
-    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-en.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://bemarketingcr.com/software-restaurantes</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/software-restaurantes"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/restaurant-software"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/software-restaurantes"/>
-    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://bemarketingcr.com/en/restaurant-software</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/software-restaurantes"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/restaurant-software"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/software-restaurantes"/>
-    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-en.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://bemarketingcr.com/software-cafeterias</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/software-cafeterias"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/cafe-software"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/software-cafeterias"/>
-    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://bemarketingcr.com/en/cafe-software</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/software-cafeterias"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/cafe-software"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/software-cafeterias"/>
     <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-en.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://bemarketingcr.com/sectores</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/sectores"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/sectors"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/sectores"/>
-    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://bemarketingcr.com/en/sectors</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/sectores"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/sectors"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/sectores"/>
-    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-en.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://bemarketingcr.com/planes</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/planes"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/plans"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/planes"/>
-    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://bemarketingcr.com/en/plans</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/planes"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/plans"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/planes"/>
-    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-en.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://bemarketingcr.com/casos-exito</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/casos-exito"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/success-stories"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/casos-exito"/>
-    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://bemarketingcr.com/en/success-stories</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/casos-exito"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/success-stories"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/casos-exito"/>
-    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-en.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://bemarketingcr.com/contacto</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/contacto"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/contact"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/contacto"/>
-    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://bemarketingcr.com/en/contact</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/contacto"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/contact"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/contacto"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-en.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/en/hotel-software</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/software-hoteles"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/hotel-software"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/software-hoteles"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-en.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/en/plans</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/planes"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/plans"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/planes"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-en.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/en/restaurant-software</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/software-restaurantes"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/restaurant-software"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/software-restaurantes"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-en.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/en/sectors</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/sectores"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/sectors"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/sectores"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-en.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/en/solutions</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/soluciones"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/solutions"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/soluciones"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-en.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/en/success-stories</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/casos-exito"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/success-stories"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/casos-exito"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-en.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/agencia/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/agencia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/agency/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/agencia/"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/agencia/casos-exito</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/agencia/casos-exito"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/agency/success-stories"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/agencia/casos-exito"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/agencia/contacto</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/agencia/contacto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/agency/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/agencia/contacto"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/agencia/marketing-digital-cafeterias</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/agencia/marketing-digital-cafeterias"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/agency/cafe-digital-marketing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/agencia/marketing-digital-cafeterias"/>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/agencia/marketing-digital-hoteles</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/agencia/marketing-digital-hoteles"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/agency/hotel-digital-marketing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/agencia/marketing-digital-hoteles"/>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/agencia/marketing-digital-restaurantes</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/agencia/marketing-digital-restaurantes"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/agency/restaurant-digital-marketing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/agencia/marketing-digital-restaurantes"/>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/agencia/nosotros</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/agencia/nosotros"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/agency/about-us"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/agencia/nosotros"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/agencia/sectores</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/agencia/sectores"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/agency/sectors"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/agencia/sectores"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/agencia/servicios</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/agencia/servicios"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/agency/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/agencia/servicios"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/agencia/social-media</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/agencia/social-media"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/agency/social-media"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/agencia/social-media"/>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/agency/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/agencia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/agency/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/agencia/"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-en.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/agency/about-us</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/agencia/nosotros"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/agency/about-us"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/agencia/nosotros"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-en.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/agency/cafe-digital-marketing</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/agencia/marketing-digital-cafeterias"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/agency/cafe-digital-marketing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/agencia/marketing-digital-cafeterias"/>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/agency/contact</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/agencia/contacto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/agency/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/agencia/contacto"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-en.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/agency/hotel-digital-marketing</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/agencia/marketing-digital-hoteles"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/agency/hotel-digital-marketing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/agencia/marketing-digital-hoteles"/>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/agency/restaurant-digital-marketing</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/agencia/marketing-digital-restaurantes"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/agency/restaurant-digital-marketing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/agencia/marketing-digital-restaurantes"/>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/agency/sectors</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/agencia/sectores"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/agency/sectors"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/agencia/sectores"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-en.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/agency/services</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/agencia/servicios"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/agency/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/agencia/servicios"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-en.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/agency/social-media</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/agencia/social-media"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/agency/social-media"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/agencia/social-media"/>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/agency/success-stories</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/agencia/casos-exito"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/agency/success-stories"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/agencia/casos-exito"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-en.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/legal/eliminacion-datos</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/legal/eliminacion-datos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/legal/data-deletion"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/legal/eliminacion-datos"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/legal/privacidad</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/legal/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/legal/privacidad"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/legal/terminos-services</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/legal/terminos-services"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/legal/terminos-services"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-es.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/en/legal/data-deletion</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/legal/eliminacion-datos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/legal/data-deletion"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/legal/eliminacion-datos"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-en.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/en/legal/privacy-policy</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/legal/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/legal/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/legal/privacidad"/>
+    <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-en.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bemarketingcr.com/en/legal/terms-of-service</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bemarketingcr.com/legal/terminos-services"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bemarketingcr.com/en/legal/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bemarketingcr.com/legal/terminos-services"/>
     <image:image><image:loc>https://bemarketingcr.com/images/og-bemarketing-en.jpg</image:loc></image:image>
   </url>
 </urlset>

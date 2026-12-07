@@ -6,13 +6,13 @@ document.addEventListener('DOMContentLoaded', () => {
   const MSG = EN ? {
     sending: 'Sending…',
     ok: 'Thank you! We received your request.',
-    fail: 'We could not send your message. Please try again or message us on WhatsApp at +506 8315-3405.',
-    offline: 'Could not reach the server. Please try again or message us on WhatsApp at +506 8315-3405.'
+    fail: 'We could not send your message. Please try again or message us on WhatsApp at +506 7095-3464.',
+    offline: 'Could not reach the server. Please try again or message us on WhatsApp at +506 7095-3464.'
   } : {
     sending: 'Enviando…',
     ok: '¡Gracias! Recibimos su solicitud.',
-    fail: 'No pudimos enviar su mensaje. Intente de nuevo o escríbanos por WhatsApp al +506 8315-3405.',
-    offline: 'Sin conexión con el servidor. Intente de nuevo o escríbanos por WhatsApp al +506 8315-3405.'
+    fail: 'No pudimos enviar su mensaje. Intente de nuevo o escríbanos por WhatsApp al +506 7095-3464.',
+    offline: 'Sin conexión con el servidor. Intente de nuevo o escríbanos por WhatsApp al +506 7095-3464.'
   };
 
   // ---------- Menú exclusivo de /agencia (ES) y /agency (EN) ----------

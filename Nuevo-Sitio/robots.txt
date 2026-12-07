@@ -1,62 +1,38 @@
+# BeMarketing — https://bemarketingcr.com
+# Un único robots.txt para todo el sitio: raíz (ES), /en/ (EN), /agencia/ (ES) y /agency/ (EN).
+# Un robots.txt dentro de una subcarpeta no se lee; por eso no existe en /agencia/ ni /agency/.
+
 User-agent: *
 Allow: /
 Disallow: /mail/
 
-# Motores de respuesta por IA (GEO) — permitidos explícitamente
-User-agent: GPTBot
-Allow: /
-Disallow: /mail/
-
-User-agent: OAI-SearchBot
-Allow: /
-Disallow: /mail/
-
-User-agent: ChatGPT-User
-Allow: /
-Disallow: /mail/
-
-User-agent: Google-Extended
-Allow: /
-Disallow: /mail/
-
-User-agent: PerplexityBot
-Allow: /
-Disallow: /mail/
-
-User-agent: Perplexity-User
-Allow: /
-Disallow: /mail/
-
-User-agent: ClaudeBot
-Allow: /
-Disallow: /mail/
-
-User-agent: Claude-SearchBot
-Allow: /
-Disallow: /mail/
-
-User-agent: Claude-User
-Allow: /
-Disallow: /mail/
-
-User-agent: anthropic-ai
-Allow: /
-Disallow: /mail/
-
-User-agent: Applebot-Extended
-Allow: /
-Disallow: /mail/
-
+# Buscadores y motores de respuesta por IA (GEO) — permitidos explícitamente.
+# Cada bot con grupo propio ignora el grupo "*", por eso se repite el Disallow.
+User-agent: Googlebot
 User-agent: Bingbot
-Allow: /
-Disallow: /mail/
-
+User-agent: Applebot
+User-agent: DuckDuckBot
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Google-Extended
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: anthropic-ai
+User-agent: Applebot-Extended
 User-agent: DuckAssistBot
+User-agent: meta-externalagent
+User-agent: Meta-ExternalFetcher
+User-agent: Amazonbot
+User-agent: MistralAI-User
 Allow: /
 Disallow: /mail/
 
-User-agent: meta-externalagent
-Allow: /
-Disallow: /mail/
+# Archivos para IA (ver también /agencia/llms.txt y /agency/llms.txt)
+# https://bemarketingcr.com/llms.txt
+# https://bemarketingcr.com/llms-full.txt
 
 Sitemap: https://bemarketingcr.com/sitemap.xml

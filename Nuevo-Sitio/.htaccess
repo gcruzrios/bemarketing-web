@@ -53,6 +53,13 @@ RewriteCond %{DOCUMENT_ROOT}/$1.html -f
 RewriteRule ^(.+?)/?$ $1.html [L]
 </IfModule>
 
+# kb/ (base de conocimiento para el asistente): accesible, pero fuera del índice de buscadores
+<IfModule mod_headers.c>
+<If "%{REQUEST_URI} =~ m#^/kb/#">
+Header set X-Robots-Tag "noindex, follow"
+</If>
+</IfModule>
+
 # Compresión
 <IfModule mod_deflate.c>
 AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/javascript application/json application/xml application/manifest+json image/svg+xml

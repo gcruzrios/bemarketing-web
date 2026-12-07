@@ -5,7 +5,7 @@
  * SMTP autenticado (mail.bemarketingcr.com) usando PHPMailer.
  *
  * Destinatarios:
- *   - Siempre: info@bemarketingcr.com
+ *   - Siempre: info@bemarketingcr.com (to_email en mail-config.php)
  *   - Copia a social@bemarketingcr.com si form_origin = "social-media"
  */
 
@@ -78,6 +78,10 @@ $email    = $field('email');
 $phone    = $field('phone');
 $sector   = $field('sector');
 $message  = $field('message');
+// Campos del formulario de diagnóstico (opcionales): tipo de solicitud, tamaño y prioridades
+$interest = $field('interest');
+$size     = $field('size');
+$needs    = $field('needs');
 $formOrigin = strtolower($field('form_origin'));
 $fromSocial = $formOrigin === 'social-media';
 
@@ -88,6 +92,7 @@ if ($email === '' || strlen($email) > 254 || !filter_var($email, FILTER_VALIDATE
 if ($phone === '' || mb_strlen($phone) > 40)            { $errors[] = 'phone'; }
 if ($sector === '' || mb_strlen($sector) > 100)         { $errors[] = 'sector'; }
 if (mb_strlen($message) > 5000)                         { $errors[] = 'message'; }
+if (mb_strlen($interest) > 100 || mb_strlen($size) > 150 || mb_strlen($needs) > 600) { $errors[] = 'extras'; }
 
 if ($errors) {
     respond(false, 'Por favor complete correctamente todos los campos requeridos.', 422);
@@ -98,28 +103,34 @@ $oneLine = static fn (string $s): string => str_replace(["\r", "\n"], ' ', $s);
 $name     = $oneLine($name);
 $business = $oneLine($business);
 $email    = $oneLine($email);
+$interest = $oneLine($interest);
+$sector   = $oneLine($sector);
 
 // --- Contenido del correo ------------------------------------------------
 // Página desde la que llegó la persona (?origen=… en /contacto)
 $origins = [
     'social-media' => ['Página de Social Media', '[Social Media] '],
-    'hoteles'      => ['Página de Marketing para Hoteles', '[Hoteles] '],
-    'restaurantes' => ['Página de Marketing para Restaurantes', '[Restaurantes] '],
-    'cafeterias'   => ['Página de Marketing para Cafeterías', '[Cafeterías] '],
+    'hoteles'      => ['Página de Software para Hoteles', '[Hoteles] '],
+    'restaurantes' => ['Página de Software para Restaurantes', '[Restaurantes] '],
+    'cafeterias'   => ['Página de Software para Cafeterías', '[Cafeterías] '],
 ];
 [$originLabel, $subjectTag] = $origins[$formOrigin] ?? ['Formulario de contacto', ''];
-$subject = $subjectTag . "Nueva solicitud: {$business} ({$sector})";
+// El tipo de solicitud va primero en el asunto: "[Demo del software] Nueva solicitud: …"
+$subject = ($interest !== '' ? "[{$interest}] " : '') . $subjectTag . "Nueva solicitud: {$business} ({$sector})";
 
 $e = static fn (string $s): string => htmlspecialchars($s !== '' ? $s : '—', ENT_QUOTES, 'UTF-8');
 $waNumber = preg_replace('/\D+/', '', $phone);
 $waLink   = $waNumber !== '' ? 'https://wa.me/' . $waNumber : '';
 
 $rows = [
+    'Solicitud' => '<strong>' . $e($interest) . '</strong>',
     'Nombre'   => $e($name),
     'Negocio'  => $e($business),
     'Correo'   => '<a href="mailto:' . $e($email) . '" style="color:#E016AE;">' . $e($email) . '</a>',
     'WhatsApp' => $waLink !== '' ? '<a href="' . $e($waLink) . '" style="color:#E016AE;">' . $e($phone) . '</a>' : $e($phone),
     'Sector'   => $e($sector),
+    'Tamaño'   => $e($size),
+    'Prioridades' => $e($needs),
     'Origen'   => $e($originLabel),
 ];
 $rowsHtml = '';
@@ -139,7 +150,7 @@ $htmlBody = <<<HTML
     </div>
     <table style="width:100%;border-collapse:collapse;margin:14px 0;">{$rowsHtml}</table>
     <div style="padding:0 26px 22px;">
-      <div style="color:#6b6780;font-size:13px;margin-bottom:6px;">¿Qué le gustaría lograr?</div>
+      <div style="color:#6b6780;font-size:13px;margin-bottom:6px;">Mensaje</div>
       <div style="background:#f7f5fb;border-left:3px solid #FF3EC8;padding:12px 14px;font-size:15px;color:#111;line-height:1.5;">{$safeMessage}</div>
       <p style="font-size:12px;color:#9a96ad;margin-top:18px;">Recibido el {$sentAt}. Responda a este correo para contestarle directamente a {$e($name)}.</p>
     </div>
@@ -148,8 +159,10 @@ $htmlBody = <<<HTML
 HTML;
 
 $textBody = "Nueva solicitud — {$originLabel}\n\n"
-    . "Nombre: {$name}\nNegocio: {$business}\nCorreo: {$email}\nWhatsApp: {$phone}\nSector: {$sector}\n\n"
-    . "¿Qué le gustaría lograr?\n" . ($message !== '' ? $message : '—') . "\n\nRecibido el {$sentAt}";
+    . "Solicitud: " . ($interest !== '' ? $interest : '—') . "\n"
+    . "Nombre: {$name}\nNegocio: {$business}\nCorreo: {$email}\nWhatsApp: {$phone}\nSector: {$sector}\n"
+    . "Tamaño: " . ($size !== '' ? $size : '—') . "\nPrioridades: " . ($needs !== '' ? $needs : '—') . "\n\n"
+    . "Mensaje\n" . ($message !== '' ? $message : '—') . "\n\nRecibido el {$sentAt}";
 
 // --- Envío por SMTP ------------------------------------------------------
 $smtp = $config['smtp'];
